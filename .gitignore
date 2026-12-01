@@ -6,3 +6,4 @@ venv/
 *.testout
 results/
 test_results/
+temp/

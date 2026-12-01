@@ -71,8 +71,8 @@ if _REPO_ROOT not in sys.path:
 from benchmark import runner as R
 from benchmark import comparison as C
 from benchmark import comparison_modes as M
-from providers.ibm.ibm_simulated_provider import IBMSimulatedProvider
-from research.baselines.naqjs_scheduler import NAQJSScheduler
+from plugins.providers import IBMSimulatedProvider
+from plugins.schedulers.naqjs import NAQJSScheduler
 
 
 WORKLOAD = os.path.join(_HERE, "workloads", "naqjs_sweep.json")
