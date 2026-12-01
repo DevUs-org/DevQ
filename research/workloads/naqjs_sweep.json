@@ -1,0 +1,43 @@
+{
+    "name": "naqjs_sweep",
+    "seed": 7,
+    "devices": [
+        {
+            "id": "nairobi",
+            "provider": "ibm.simulated",
+            "backend": {
+                "backend_name": "FakeNairobiV2"
+            },
+            "config": "research/configs/naqjs_sweep.config.json"
+        }
+    ],
+    "arrival": {
+        "pattern": "batch"
+    },
+    "jobs": [
+        {
+            "circuit": "research/circuits/qasmbench/small/pea_n5.qasm",
+            "shots": 2048
+        },
+        {
+            "circuit": "research/circuits/qasmbench/small/qft_n4.qasm",
+            "shots": 256
+        },
+        {
+            "circuit": "research/circuits/qasmbench/small/simon_n6.qasm",
+            "shots": 128
+        },
+        {
+            "circuit": "research/circuits/qasmbench/small/lpn_n5.qasm",
+            "shots": 1024
+        },
+        {
+            "circuit": "research/circuits/qasmbench/small/simon_n6.qasm",
+            "shots": 6144
+        },
+        {
+            "circuit": "research/circuits/qasmbench/small/qaoa_n6.qasm",
+            "shots": 8192
+        }
+    ]
+}
